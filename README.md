@@ -264,7 +264,7 @@ Students can note dates for assignments, projects, exams and other things. It gi
 
 ---
 
-# 🛠️ Tech and Development
+#  Tech and Development
 
 These projects are early apps built as part of my learning.
 
